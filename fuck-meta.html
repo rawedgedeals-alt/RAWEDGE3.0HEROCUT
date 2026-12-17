@@ -47,7 +47,11 @@
 .fm-story .fm-who{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;margin-bottom:9px}
 .fm-story .fm-who b{color:#fff;font-size:15px}
 .fm-story .fm-who span{color:#39FF14;font-size:11px;font-weight:800;letter-spacing:.05em}
-.fm-story p{margin:0;color:#c3ced4}
+.fm-story p{margin:0 0 14px;color:#c3ced4;line-height:1.65}
+.fm-story p:last-child{margin-bottom:0}
+.fm-story-featured{border-color:#39ff1488;background:linear-gradient(145deg,#0b1711,#0b1016 58%);box-shadow:0 0 42px #39ff1414}
+.fm-story-featured .fm-who b{font-size:20px}
+.fm-story-kicker{display:block;color:#39FF14;font-size:11px;font-weight:1000;letter-spacing:.14em;margin-bottom:12px}
 @media(max-width:800px){.fm-toll{grid-template-columns:repeat(2,1fr)}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F04WYKNV6S"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-F04WYKNV6S");</script>
@@ -98,11 +102,11 @@
 </form>
 <script>if(new URLSearchParams(location.search).get("story")==="sent"){document.getElementById("story-thanks").style.display="block"}</script>
 
-<h2>The Wall — stories from the silenced</h2>
-<p class="fm-honesty">Reader-submitted stories. Published after review; RawEdge hasn't independently verified them.</p>
+<h2 id="dirty-laundry" style="scroll-margin-top:90px">Dirty Laundry — stories from the silenced</h2>
+<p class="fm-honesty">Story #1 is ours. Reader stories are published after review; RawEdge hasn't independently verified reader submissions.</p>
 <div class="fm-wall">
 <!-- STORY CARD — copy this whole block to add each newly approved story -->
-<div class="fm-story"><div class="fm-who"><b>RawEdge</b><span>THE ONE WRITING THIS PAGE · FACEBOOK + INSTAGRAM + THREADS · DECEMBER 2026</span></div><p>I verified my identity with my real Louisiana ID — the same one Meta had accepted two weeks before. They banned me anyway. Eight accounts gone: my profile, both Pages, three Instagrams, both Threads. No reason named. Appeal denied with "you cannot request a review again." Even the button to download my own information does nothing. My crime? Running a review site that reads the fine print and refuses to sell its rankings.</p></div>
+<article class="fm-story fm-story-featured"><span class="fm-story-kicker">DIRTY LAUNDRY · STORY #1</span><div class="fm-who"><b>RawEdge</b><span>DECEMBER 6, 2026 · FACEBOOK + INSTAGRAM + THREADS</span></div><p>On December 6, 2026, Meta permanently banned my Facebook profile, <strong>Bryan Jones Junior</strong>. Then the rest fell with it: both Facebook Pages, all three Instagrams — <strong>@discoverwhatif.ai</strong>, <strong>@brya.njonesjr</strong>, and <strong>@rawedgecasinodeals</strong> — and both Threads accounts. Eight accounts. Gone.</p><p>I appealed with my real Louisiana ID. It failed anyway. No reason given. No human being to talk to. No appeal route left. Just a machine slamming the door and telling me the case was closed.</p><p>So I rebuilt where Meta doesn't hold the keys: TikTok, YouTube, Telegram, and my own websites. They took the accounts. They didn't take the work, the voice, or the truth. This wall starts with my story — now air out yours.</p></article>
 <!-- /STORY CARD -->
 </div>
 
